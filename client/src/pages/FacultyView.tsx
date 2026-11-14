@@ -36,7 +36,8 @@ export default function Home() {
   );
   const navigate = useNavigate();
 
-  const API_BASE_URL = import.meta.env.VITE_API_URL;
+  const API_BASE_URL = import.meta.env.VITE_API_URL; // Azure hosting the site
+  const AI_API_URL = import.meta.env.VITE_AI_API_URL; // Google Cloud hosting the AI API
 
   async function fetchMeetingRequest() {
         try {
@@ -114,8 +115,7 @@ export default function Home() {
     courses: [...courses],
     jobs: [...jobs],
   };
-    const address = "https://gcn-dqn-model-873971735932.us-east1.run.app";
-    const res = await fetch(`${address}/report`,
+    const res = await fetch(`${AI_API_URL}/report`,
       {
         method: "POST",
         headers: {
