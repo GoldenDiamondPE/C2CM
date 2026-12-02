@@ -8,14 +8,16 @@ import Faculty from './pages/Faculty';
 import FileUpload from './pages/FileUpload';
 import LoginMain from './pages/LoginMain';
 import Register from './pages/Register';
-import LoginStudent from './pages/LoginStudent';
-import LoginAdmin from './pages/LoginAdmin';
-import LoginFaculty from './pages/LoginFaculty';
+//import LoginStudent from './pages/LoginStudent';
+//import LoginAdmin from './pages/LoginAdmin';
+//import LoginFaculty from './pages/LoginFaculty';
 import StudentCourseFetch from './pages/StudentCourseFetch';
 import StudentMeetingRequest from './pages/StudentMeetingRequest';
-import Demo from './pages/zDemo';
+//import Demo from './pages/zDemo';
 import FacultyView from './pages/FacultyView';
 import CourseFetch from './pages/CourseFetch';
+
+import LoginUnified from './pages/LoginUnified';
 
 const router = createBrowserRouter([
   {
@@ -29,15 +31,17 @@ const router = createBrowserRouter([
       { path: "faculty", element: <Faculty /> },
       { path: "fileupload", element: <FileUpload />},
       { path: "loginmain", element: <LoginMain /> },
-      { path: "loginstudent", element: <LoginStudent /> },
-      { path: "loginadmin", element: <LoginAdmin /> },
-      { path: "loginfaculty", element: <LoginFaculty /> },
+      //{ path: "loginstudent", element: <LoginStudent /> },
+      //{ path: "loginadmin", element: <LoginAdmin /> },
+      //{ path: "loginfaculty", element: <LoginFaculty /> },
       { path: "studentcoursefetch", element: <StudentCourseFetch /> },
       { path: "student", element: <StudentMeetingRequest /> }, 
-      { path: "demo", element: <Demo /> },
+      //{ path: "demo", element: <Demo /> },
       { path: "facultyview", element: <FacultyView /> },
       { path: "coursefetch", element: <CourseFetch /> },
       { path: "register", element: <Register /> },
+
+      { path: "login", element: <LoginUnified />},
 
     ],
   },
