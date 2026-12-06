@@ -56,7 +56,7 @@ export default function Home() {
   return (
     <div>
       <Helmet>
-        <title>Admin | C2CM</title>
+        <title>Login | C2CM</title>
       </Helmet>
 
       <div className="mx-auto mt-15 w-full max-w-lg rounded-xl p-6 text-black border-8 border-psuBeaver">
