@@ -45,6 +45,11 @@ export default function Home() {
   }, []);
 
   async function deleteUser(id: string) {
+    // Require confirmation of deletion
+    if(!window.confirm("Are you sure you want to delete this user?")) {
+      return;
+    }
+
     try {
       const res = await fetch(`${API_BASE_URL}/api/auth/users/${id}`, {
         method: "DELETE",
@@ -55,7 +60,7 @@ export default function Home() {
       if (!res.ok) {
         console.error(data.message);
         return;
-      }
+      } 
 
       // Remove the deleted user from the state
       fetchUsers();
