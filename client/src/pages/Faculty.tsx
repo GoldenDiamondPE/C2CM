@@ -42,6 +42,11 @@ export default function Home() {
   }
 
   async function deleteRequest(requestId: string) {
+    // Require confirmation of deletion
+    if(!window.confirm("Are you sure you want to delete this request?")) {
+      return;
+    }
+
     try {
       const res = await fetch(`${API_BASE_URL}/api/meetings/${requestId}`, {
         method: "DELETE",
