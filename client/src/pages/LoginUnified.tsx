@@ -46,6 +46,7 @@ export default function Home() {
         navigate("/faculty");
         break;
       default:
+        localStorage.setItem("userId", data.id);
         navigate("/student");
         break;
     }
